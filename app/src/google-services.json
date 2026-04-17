@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "118555983367",
+    "project_id": "daily-news-7a444",
+    "storage_bucket": "daily-news-7a444.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:118555983367:android:5f6640436268b15545f4a2",
+        "android_client_info": {
+          "package_name": "com.example.dailynews"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2hC8hGYhr9yI_rojo640z1NBQYB0Uqkk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Primary Brand Colors - Modern News Theme -->
+    <color name="primary_color">#2962FF</color>
+    <color name="colorPrimary">#2962FF</color>
+    <color name="primary_dark">#0039CB</color>
+    <color name="primary_light">#768FFF</color>
+    <color name="accent_color">#FF6D00</color>
+    <color name="accent_light">#FF9E40</color>
+    
+    <!-- Background Colors -->
+    <color name="background_light">#F5F7FA</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="input_background">#FFFFFF</color>
+    <color name="surface_color">#FFFFFF</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#1A202C</color>
+    <color name="text_secondary">#718096</color>
+    <color name="text_tertiary">#A0AEC0</color>
+    <color name="social_button_text">#1A202C</color>
+    
+    <!-- Button Colors -->
+    <color name="button_primary">#2962FF</color>
+    <color name="button_primary_pressed">#0039CB</color>
+    
+    <!-- UI Element Colors -->
+    <color name="icon_tint">#A0AEC0</color>
+    <color name="divider_color">#E2E8F0</color>
+    
+    <!-- Bottom Navigation -->
+    <color name="bottom_nav_selected">#2962FF</color>
+    <color name="bottom_nav_unselected">#A0AEC0</color>
+    <color name="bottom_nav_background">#FFFFFF</color>
+    <color name="bottom_nav_divider">#E2E8F0</color>
+    
+    <!-- Category Colors -->
+    <color name="category_indicator">#2962FF</color>
+    <color name="category_bg_selected">#2962FF</color>
+    <color name="category_bg_unselected">#E2E8F0</color>
+    <color name="category_text_selected">#FFFFFF</color>
+    <color name="category_text_unselected">#718096</color>
+    
+    <!-- Overlay -->
+    <color name="overlay_dark">#CC000000</color>
+    <color name="ripple_color">#1A2962FF</color>
+</resources>
